@@ -3,6 +3,6 @@
 - [[Inicio|Home]]
 - [[Arquitectura]]
 - [[Docker]]
-- [[CI-CD]]
+- [[CI-CD|CI‐CD]]
 - [[GitFlow]]
-- [[Solucion-de-problemas]]
+- [[Solución de problemas|Solucion‐de‐problemas]]
