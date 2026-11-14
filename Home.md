@@ -11,9 +11,9 @@ Bienvenido a la documentación técnica de **TaskFlow**, una app de tareas que d
 |--------|-----------|
 | [[Arquitectura]] | Servicios, redes, volúmenes y flujo de una petición |
 | [[Docker]] | Dockerfiles explicados línea a línea y buenas prácticas |
-| [[CI-CD]] | Workflows de GitHub Actions |
+| [[CI-CD|CI‐CD]] | Workflows de GitHub Actions |
 | [[GitFlow]] | Estrategia de ramas, protección de ramas y Pull Requests |
-| [[Solucion-de-problemas]] | Errores frecuentes y cómo resolverlos |
+| [[Solución de problemas|Solucion‐de‐problemas]] | Errores frecuentes y cómo resolverlos |
 
 ## Tecnologías
 
